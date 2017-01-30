@@ -11,9 +11,6 @@ La segunda cabecera, repetida debajo de la ficha, muestra la posición de la fic
 
 Gracias al botón de '**PDF**' podemos generar un documento con los datos de la venta para imprimir directamente o guardarlo en disco duro.
 
-[[image:|567x397px]]
-
-
 
 Al pulsar en Modificar nos mostrar una ventana para cambiar datos que estén relacionados con la venta, no con los clientes, vehículos, etc.
 
