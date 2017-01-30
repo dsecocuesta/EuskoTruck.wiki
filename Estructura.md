@@ -19,8 +19,29 @@ El proyecto web se compone de los siguientes archivos y directorios:
 
 5. **PAGINAS**: Resto de páginas de la web: menú principal, clientes, ventas…
 
-6. **INDEX.HTML**: Inicio de la web, contiene el login.
+6. **PDF**: Librería y fuentes de FPDF (Free PDF).
+
+7. **PHPMailer**: Librería en PHP para enviar emails.
+
+8. **INDEX.HTML**: Inicio de la web, contiene el login.
+
+9. **INSTALL.PHP**: Instalador de la web.
 
 
+
+**Tecnología utilizada:**
+•	HTML5
+•	CSS3
+•	PHP5
+•	JavaScript
+•	MySQL
+•	JQuery
+•	Ajax
+
+
+**Librerías utilizadas:**
+•	FPDF
+•	PHPMailer
+•	Lightbox
 
 
