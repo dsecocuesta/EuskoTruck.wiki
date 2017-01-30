@@ -29,6 +29,8 @@ El proyecto web se compone de los siguientes archivos y directorios:
 
 
 
+
+
 **Tecnología utilizada:**
 •	HTML5
 •	CSS3
