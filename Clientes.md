@@ -7,8 +7,6 @@ En cualquiera de los 2 casos tendremos una función en JavaScript que comprobara
 
 Algunos campos como el código postal o el teléfono tienen un máximo de caracteres establecido.
 
-[[image:|567x385px]]
-
 Mediante la librería '**PHPMailer**' tenemos la opción de mandar un email al cliente seleccionado.
 
 Podemos modificar nombre, email y el mensaje a enviar.
