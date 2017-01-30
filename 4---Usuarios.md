@@ -12,5 +12,5 @@ El Alias y la Contraseña son obligatorios. Con la opción de activo nos dará a
 
 Ningún usuario es eliminado de la base de datos. Modificamos  el campo Borrado a 1 para filtrarlo cuando sea necesario.
 
-Debajo de la tabla de usuarios encontramos la posibilidad de exportar los datos a un archivo Excel (csv). Generará un Excel en el directorio actual y otro descargará automáticamente mediante nuestro navegador. Podemos elegir para exportar los usuarios, clientes, vehículos y registros.
+Debajo de la tabla de usuarios encontramos la posibilidad de exportar los datos a un archivo **Excel (csv)**. Generará un Excel en el directorio actual y otro descargará automáticamente mediante nuestro navegador. Podemos elegir para exportar los usuarios, clientes, vehículos y registros.
 
